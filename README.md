@@ -4,7 +4,7 @@ An interactive 3D scrollytelling experience tracing a coffee bean's journey from
 
 ## Live Demo
 
-`https://YOUR-USERNAME.github.io/crop-to-cup/`
+`https://vilaskr.github.io/coffee-journey-3d/`
 
 ## Features
 
