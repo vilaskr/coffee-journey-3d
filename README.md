@@ -23,11 +23,17 @@ An interactive 3D scrollytelling experience tracing a coffee bean's journey from
 - **Built-in playback & navigation:** Sticky scroll stage, play/pause auto-story mode, previous/next controls, chapter counter (`00 / 10`), progress rail, and subtle pointer parallax tilt.
 - **Accessible by default:** Respects `prefers-reduced-motion` and includes fallback imagery.
 
+## Copyright and commercial licensing
+
+The project-specific 3D design and other original materials are reserved to their copyright owner. Viewing the demo is welcome. For commercial use, reuse, or a customised version, contact [Vilas K R](https://github.com/vilaskr). Third-party components remain under their respective licences; see [COPYRIGHT.md](COPYRIGHT.md).
+
 ## Usage
 
 Open `index.html` (or `coffee-final-1.html`) directly in any modern web browser, or deploy via **GitHub Pages** (`Settings` → `Pages` → `main` branch / root).
 
-## White-Label Customization
+## White-Label Customization (licensed clients)
+
+This configuration is provided for authorised licensees. Please contact the project owner before using or adapting it for a client or business.
 
 Edit the `window.BRAND` object at the top of the HTML file to rebrand the experience:
 
